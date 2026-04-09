@@ -1,5 +1,24 @@
 @import "tailwindcss";
 
+@layer utilities {
+  .animate-flip-down {
+    animation: flipDown 0.5s cubic-bezier(0.45, 0, 0.55, 1) both;
+    transform-origin: top center;
+    perspective: 1200px;
+  }
+}
+
+@keyframes flipDown {
+  0% {
+    opacity: 0;
+    transform: rotateX(80deg) translateY(-50px) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: rotateX(0deg) translateY(0) scale(1);
+  }
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;

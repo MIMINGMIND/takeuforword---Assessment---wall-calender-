@@ -32,6 +32,11 @@ Follow these instructions to start the development server and view the project l
 5. **View the application**:
    Open [http://localhost:3000](http://localhost:3000) in your web browser.
 
+Live demo link: https://wallcalender-theta.vercel.app/
+
+Demo video:
+https://drive.google.com/file/d/1SRoNIYGQMrOKXTgLHBHVlrw7ZChdt6f8/view?usp=drive_link
+
 ## Technologies Used
 - Next.js (App Router)
 - React
